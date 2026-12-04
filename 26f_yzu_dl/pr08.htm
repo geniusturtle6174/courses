@@ -1,0 +1,72 @@
+﻿<html>
+<head>
+	<title>EEA680A--Deep Learning</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<link rel=stylesheet type="text/css" href="myCss.css">
+	<script type="text/javascript" src="myJs.js"></script>
+	<base target="_blank">
+</head>
+<body bgcolor="#ccccff">
+
+<p style="background-color:#9f9;text-align:center;font-size:17pt">Practice 08</p>
+
+<p style="background-color:#f99;font-size:17pt">Problem Desc</p>
+
+<p class="lang-ch">每題 50 分，最高給至 100 分。請都將實驗結果，以註解的方式，在各題的程式碼中提供；若需截圖時，請以 *.png 或 *.jpg 的格式提供。</p>
+<p class="lang-en">Each question is worth 50 points, up to a maximum of 100 points. Please provide your experiment results as comments in the code of each question. If you need to provide screenshots, please use the *.png or *.jpg format.</p>
+
+<ul>
+	<li class="lang-ch">Autoencoder 用於異常偵測：使用 MNIST 資料集，並將「你的學號除以五取餘數」和「你的學號除以五取餘數再加五」視為異常類別，其餘視為正常類別後，以正常類別訓練一 autoencoder；再分別以正常與異常資料，觀察與計算重建損失分布是否有差異。</li>
+	<li class="lang-en">Autoencoder for anomaly detection: Use the MNIST dataset. Treat the two classes "the remainder of your student ID divided by 5" and "the remainder of your student ID divided by 5, plus 5" as the anomaly classes, and treat the other classes as normal classes. Train an autoencoder with the normal classes only. Then, using normal data and anomaly data separately, observe and calculate whether the distributions of the reconstruction loss are different.</li>
+	<li class="lang-ch">GAN 相關實驗：挑選 GAN 篇章的任一範例，先不要修改，直接跑跑看，觀察其效果；再試著調整超參數，以取得比較順眼的效果。</li>
+	<li class="lang-en">GAN experiments: Pick any one example from the GAN chapter. First run it without any changes and observe the results. Then try adjusting the hyperparameters to get results that look better to you.</li>
+</ul>
+
+<p style="background-color:#f99;font-size:17pt">Detailed Rules</p>
+<ul>
+	<li>
+		<span class="lang-ch">方法與函式庫限制：</span>
+		<span class="lang-en">Restrictions on methods and libraries:</span>
+		<ul>
+			<li class="lang-ch">能 import 的函式庫只有 matplotlib、numpy、sklearn、torch、torchvision，以及 Python 內建的函式庫。</li>
+			<li class="lang-en">The only libraries you may import are matplotlib, numpy, sklearn, torch, torchvision, and Python's built-in libraries.</li>
+			<li class="lang-ch">若欲使用不在上列中的函式庫，應先取得教師同意。</li>
+			<li class="lang-en">If you wish to use a library not listed above, you must obtain the instructor's approval in advance.</li>
+		</ul>
+	</li>
+	<li>
+		<span class="lang-ch">繳送規則：</span>
+		<span class="lang-en">Submission rules:</span>
+		<ul>
+			<li class="lang-ch">12/10 08:00 前，繳送程式碼（可執行的 *.py file，不要壓縮，不接受其他格式）至 portal。</li>
+			<li class="lang-en">By 08:00 on 12/10, submit your code (executable *.py file, not compressed; other formats are not accepted) to the portal.</li>
+			<li class="lang-ch">兩題應分開於不同檔案撰寫，並清楚標示題號。</li>
+			<li class="lang-en">The two questions should be written in separate files, with the question numbers clearly labeled.</li>
+			<li class="lang-ch">若有截圖，則其主檔名應能容易看出題號，並應一併繳送至 portal，亦不要壓縮。</li>
+			<li class="lang-en">If you have screenshots, their main filenames should make the question number easy to see, and they should also be submitted to the portal, not compressed.</li>
+		</ul>
+	</li>
+	<li>
+		<span class="lang-ch">下列內容酌予納入評分考量：</span>
+		<span class="lang-en">The following will be taken into account in grading as appropriate:</span>
+		<ul>
+			<li class="lang-ch">12/04 當日在課堂時間完成的進度。因此，離開教室前，應找教師或助教確認進度。</li>
+			<li class="lang-en">The progress you complete during class time on 12/04. Therefore, before leaving the classroom, you should check your progress with the instructor or a TA.</li>
+			<li class="lang-ch">實驗規劃與內容的妥善度等。</li>
+			<li class="lang-en">How well-planned your experiments and content are, and so on.</li>
+		</ul>
+	</li>
+</ul>
+
+<p style="background-color:#f99;font-size:17pt">Grading Policy</p>
+
+<ul>
+	<li class="lang-ch">繳送內容符合要求即得滿分。</li>
+	<li class="lang-en">You will receive full marks if your submission meets the requirements.</li>
+	<li class="lang-ch">不符合要求，且未能於 12/11 課程結束前妥善修正者，酌予扣分。</li>
+	<li class="lang-en">If your submission does not meet the requirements and you fail to properly correct it before the end of the class on 12/11, points will be deducted.</li>
+	<li class="lang-ch">12/11 課堂時間結束前仍未繳交者不給分。</li>
+	<li class="lang-en">If you still have not submitted by the end of the class on 12/11, you will receive no score.</li>
+</ul>
+
+</body></html>
